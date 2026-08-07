@@ -1,0 +1,40 @@
+{
+  "name": "busybar-mpris",
+  "version": "1.0.0",
+  "description": "Linux MPRIS now-playing widget for the BUSY Bar device — reads any MPRIS-compatible media player via D-Bus",
+  "type": "module",
+  "keywords": [
+    "busybar",
+    "busy-bar",
+    "mpris",
+    "linux",
+    "now-playing",
+    "media-player",
+    "dbus",
+    "widget",
+    "playerctl"
+  ],
+  "author": "busybar-mpris contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tomasdev/busybar-mpris.git"
+  },
+  "homepage": "https://github.com/tomasdev/busybar-mpris",
+  "bugs": {
+    "url": "https://github.com/tomasdev/busybar-mpris/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "peerDependencies": {
+    "transliteration": "^2.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  }
+}
